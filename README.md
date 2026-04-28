@@ -31,9 +31,5 @@ A simple Java-based bus reservation system that allows users to book, view, and 
   - `Route.java`: Route model
   - `Schedule.java`: Schedule model
   - `ReservationSystem.java`: Main system logic
-  - `CancelPolicy.java`: Cancellation policy
-
-## Contributing
-
-Feel free to fork and contribute!</content>
+  - `CancelPolicy.java`: Cancellation policy</content>
 <parameter name="filePath">c:\Users\haris\Desktop\BusReservationSystem\README.md
